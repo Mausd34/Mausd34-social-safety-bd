@@ -1,0 +1,14 @@
+Depth 4, 100 games per pair
+
+Position vs Offensive: 39-57, draws 4
+Position vs Defensive: 43-27, draws 30
+Position vs Hybrid: 33-50, draws 17
+Offensive vs Defensive: 50-29, draws 21
+Offensive vs Hybrid: 42-55, draws 3
+Defensive vs Hybrid: 18-45, draws 37
+
+Heuristic  Win  Loss Draw  W/L   ms/move
+Position    115  134   51  0.86  0.6
+Offensive   149  123   28  1.21  2.0
+Defensive    74  138   88  0.54  2.0
+Hybrid      150   93   57  1.61  5.7
